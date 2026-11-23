@@ -1,6 +1,7 @@
 Final Deployment
 
-# Kalki — privacy-first AIOps
+# Kalki — privacy-first AIOpsc
+---------------------------------------------
 
 For the deployed website, see [Vercel routing and backend connection](docs/vercel.md).
 The combined build serves the landing page at `/` and the console at `/app`.
